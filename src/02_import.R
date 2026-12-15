@@ -1,10 +1,10 @@
 library(readr)
 library(aws.s3)
 
-bucket_name <- "breizh2235"
+bucket_name <- "id3263"
 file_path <- "diffusion/projet/input/loto_201911.csv"
 
-communes <- aws.s3::s3read_using(
+loto_raw<- aws.s3::s3read_using(
   FUN = readr::read_delim,
   delim = ";",
   object = file_path,
